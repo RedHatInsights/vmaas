@@ -1,6 +1,6 @@
 ARG ALT_REPO
 
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1795198179@sha256:08d4c70f1baf6537a0728656cf7942d561e74a35916509d205b6519861266352 AS buildimg
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796072640@sha256:6b3eee1cd23c2a045648e963546a733110a5d53f190bce03157eff172d633892 AS buildimg
 
 ARG ALT_REPO
 
@@ -29,7 +29,7 @@ RUN pip3.12 install --upgrade pip && \
 
 # -------------
 # runtime image
-FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1795198179@sha256:08d4c70f1baf6537a0728656cf7942d561e74a35916509d205b6519861266352 AS runtimeimg
+FROM registry.access.redhat.com/ubi9/ubi-minimal:9.9-1796072640@sha256:6b3eee1cd23c2a045648e963546a733110a5d53f190bce03157eff172d633892 AS runtimeimg
 
 ARG ALT_REPO
 
