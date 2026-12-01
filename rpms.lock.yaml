@@ -32,13 +32,13 @@ arches:
     name: gcc
     evr: 11.5.0-17.el9_9
     sourcerpm: gcc-11.5.0-17.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/git-core-2.52.0-1.el9.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/git-core-2.52.1-1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 5293286
-    checksum: sha256:6264aa556d583604f34def3674f5830a70cfee0aac283719e4df295db38acb53
+    size: 5296855
+    checksum: sha256:6ba3fae1010b62fd3f59bbc143dc9eac4b42a000747419090222c793bb71489f
     name: git-core
-    evr: 2.52.0-1.el9
-    sourcerpm: git-2.52.0-1.el9.src.rpm
+    evr: 2.52.1-1.el9_9
+    sourcerpm: git-2.52.1-1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
     size: 47017
@@ -53,48 +53,48 @@ arches:
     name: glibc-headers
     evr: 2.34-290.el9_9
     sourcerpm: glibc-2.34-290.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/go-toolset-1.27.3-1.el9_9.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/go-toolset-1.27.4-1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 13069
-    checksum: sha256:f774752399b1cf6c9c6d74ad9cafc0882406505c41f102ffcffd3174a9871e7b
+    size: 13017
+    checksum: sha256:d1a6bfdb37d628fd84149b24a48b459c89156f62fe1774f8a67239da9e5de4e1
     name: go-toolset
-    evr: 1.27.3-1.el9_9
-    sourcerpm: golang-1.27.3-1.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/golang-1.27.3-1.el9_9.x86_64.rpm
+    evr: 1.27.4-1.el9_9
+    sourcerpm: golang-1.27.4-1.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/golang-1.27.4-1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 1523026
-    checksum: sha256:caabc52c080f48c779394dee3ac5bcb3af7fbc4f0e2f94a6629ff30f4f861624
+    size: 1522950
+    checksum: sha256:99f1310e48bdebcc0549605a14019d97c6e4b50b374b8ccbb7d8cb3432019a39
     name: golang
-    evr: 1.27.3-1.el9_9
-    sourcerpm: golang-1.27.3-1.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/golang-bin-1.27.3-1.el9_9.x86_64.rpm
+    evr: 1.27.4-1.el9_9
+    sourcerpm: golang-1.27.4-1.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/golang-bin-1.27.4-1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 53106381
-    checksum: sha256:d41b9b799e63da26dfb3e5210cabf31dfa0e29ef8bf641575dcdaae052f4d2c8
+    size: 53163969
+    checksum: sha256:beeace69b6fa8da7b1169ba28aec7ea57f383203d599d13edfc25b0fc77e1145
     name: golang-bin
-    evr: 1.27.3-1.el9_9
-    sourcerpm: golang-1.27.3-1.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/golang-race-1.27.3-1.el9_9.x86_64.rpm
+    evr: 1.27.4-1.el9_9
+    sourcerpm: golang-1.27.4-1.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/golang-race-1.27.4-1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 1793377
-    checksum: sha256:605666cfeed78c94804d057c48011c3dcc59610270302b9e8715aed5d154ee4e
+    size: 693379
+    checksum: sha256:01029397a09d25f9fe2efa80a372458bef5553b399856db2e86814cc7ad1b08f
     name: golang-race
-    evr: 1.27.3-1.el9_9
-    sourcerpm: golang-1.27.3-1.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/golang-src-1.27.3-1.el9_9.noarch.rpm
+    evr: 1.27.4-1.el9_9
+    sourcerpm: golang-1.27.4-1.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/golang-src-1.27.4-1.el9_9.noarch.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 13720220
-    checksum: sha256:2ac0fd2de5308fb5f20a5b10298780a730ee9e0fc4becb6722656e29e94f0c43
+    size: 13733023
+    checksum: sha256:4a03eac0b1da90de620a4c4e0a7199a247fff86c02b416dbdf5ece683b998458
     name: golang-src
-    evr: 1.27.3-1.el9_9
-    sourcerpm: golang-1.27.3-1.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.24.1.el9_9.x86_64.rpm
+    evr: 1.27.4-1.el9_9
+    sourcerpm: golang-1.27.4-1.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.28.1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 2776853
-    checksum: sha256:fa32ef8311cd60127da5f4b38f15b30d51f2f50c146124b9e1b6ab7028ea39d6
+    size: 2799893
+    checksum: sha256:14f9ab344324339a0ca4644d4c863ed69e4793b34480e66142f007784e3bbf3d
     name: kernel-headers
-    evr: 5.14.0-741.24.1.el9_9
-    sourcerpm: kernel-5.14.0-741.24.1.el9_9.src.rpm
+    evr: 5.14.0-741.28.1.el9_9
+    sourcerpm: kernel-5.14.0-741.28.1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/l/libffi-devel-3.4.2-8.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
     size: 32520
@@ -207,20 +207,20 @@ arches:
     name: popt-devel
     evr: 1.18-8.el9
     sourcerpm: popt-1.18-8.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/postgresql-16.15-1.module+el9.9.0+24998+448a67e8.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/postgresql-16.16-1.module+el9.9.0+25459+b8d9087a.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 2064997
-    checksum: sha256:7c813eb7e92fc69ac97cf58d349d781b3a22ba11ba4a5bed34b47d9198fab001
+    size: 2048320
+    checksum: sha256:8759431d9e26dd170b189912e81baf0ba6ccd4d4d7bc8fe774f800ce9ba771e5
     name: postgresql
-    evr: 16.15-1.module+el9.9.0+24998+448a67e8
-    sourcerpm: postgresql-16.15-1.module+el9.9.0+24998+448a67e8.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/postgresql-private-libs-16.15-1.module+el9.9.0+24998+448a67e8.x86_64.rpm
+    evr: 16.16-1.module+el9.9.0+25459+b8d9087a
+    sourcerpm: postgresql-16.16-1.module+el9.9.0+25459+b8d9087a.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/postgresql-private-libs-16.16-1.module+el9.9.0+25459+b8d9087a.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 153046
-    checksum: sha256:b07d7ae0ce8c297d7fbeaa32e150f9903721119d9ab22e60bba644d47a7cd785
+    size: 154093
+    checksum: sha256:4682cb998bb4ce0481c49b5cd144d9692b0391fa19055311828108951af28041
     name: postgresql-private-libs
-    evr: 16.15-1.module+el9.9.0+24998+448a67e8
-    sourcerpm: postgresql-16.15-1.module+el9.9.0+24998+448a67e8.src.rpm
+    evr: 16.16-1.module+el9.9.0+25459+b8d9087a
+    sourcerpm: postgresql-16.16-1.module+el9.9.0+25459+b8d9087a.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/p/python-unversioned-command-3.9.25-16.el9_9.noarch.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
     size: 13937
@@ -564,20 +564,20 @@ arches:
     name: make
     evr: 1:4.3-8.el9
     sourcerpm: make-4.3-8.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/o/openssh-9.9p1-16.el9_9.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/o/openssh-9.9p1-17.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 444039
-    checksum: sha256:eb1da6468ea84a8c60216f0cabf6f5b6e8d11d52005a3b2d5a18c72853c94f7a
+    size: 444459
+    checksum: sha256:98565b666592c4787ff624816730752ae9b6e084e484ae8146128e73057cd16d
     name: openssh
-    evr: 9.9p1-16.el9_9
-    sourcerpm: openssh-9.9p1-16.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/o/openssh-clients-9.9p1-16.el9_9.x86_64.rpm
+    evr: 9.9p1-17.el9_9
+    sourcerpm: openssh-9.9p1-17.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/o/openssh-clients-9.9p1-17.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 801252
-    checksum: sha256:5614888be17b0926d52ba1b93e5d7b19fbfe30b7d8c9c6973021a034473c3c4b
+    size: 801569
+    checksum: sha256:121593fb4199a60b2b4d9753214973645cee723c04a5d5c8c0b6c8387cca7b7f
     name: openssh-clients
-    evr: 9.9p1-16.el9_9
-    sourcerpm: openssh-9.9p1-16.el9_9.src.rpm
+    evr: 9.9p1-17.el9_9
+    sourcerpm: openssh-9.9p1-17.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/o/openssl-3.5.9-1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 1573955
@@ -753,18 +753,18 @@ arches:
     checksum: sha256:1e6d052a872c406bfb3d3e9857b3ef58063712938589fb8ee74a9ec3c02490a3
     name: delve
     evr: 1.27.2-2.el9_9
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/source/SRPMS/Packages/g/git-2.52.0-1.el9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/source/SRPMS/Packages/g/git-2.52.1-1.el9_9.src.rpm
     repoid: rhel-9-for-x86_64-appstream-source-rpms
-    size: 8014389
-    checksum: sha256:791f7585f247061d5a6f55416f480a7dbb09b19578e7d7f664aa8aba20074802
+    size: 8019799
+    checksum: sha256:ed5484cc90b7bb1396e60aa8d26d3446f035ed5b91a7395b8ba0815b9f7a2b62
     name: git
-    evr: 2.52.0-1.el9
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/source/SRPMS/Packages/g/golang-1.27.3-1.el9_9.src.rpm
+    evr: 2.52.1-1.el9_9
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/source/SRPMS/Packages/g/golang-1.27.4-1.el9_9.src.rpm
     repoid: rhel-9-for-x86_64-appstream-source-rpms
-    size: 37562968
-    checksum: sha256:f0e12de41b7ae6e71046d5151769be0ead0d0f016933af56445d64771ee68afb
+    size: 37563874
+    checksum: sha256:d6ae3b7de0503d413c9cb1ee968b95dd7331ff22546e263bebff48ee883ec33b
     name: golang
-    evr: 1.27.3-1.el9_9
+    evr: 1.27.4-1.el9_9
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/source/SRPMS/Packages/l/libmpc-1.2.1-4.el9.src.rpm
     repoid: rhel-9-for-x86_64-appstream-source-rpms
     size: 846236
@@ -801,12 +801,12 @@ arches:
     checksum: sha256:8d91fc3bd7ecaea137e49dc03e6a96cafeca01d6ff2a56614d179d264060c132
     name: nginx
     evr: 2:1.20.1-32.el9_9.2
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/source/SRPMS/Packages/p/postgresql-16.15-1.module+el9.9.0+24998+448a67e8.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/source/SRPMS/Packages/p/postgresql-16.16-1.module+el9.9.0+25459+b8d9087a.src.rpm
     repoid: rhel-9-for-x86_64-appstream-source-rpms
-    size: 48519227
-    checksum: sha256:d0870c78bc7108f7ec7f5db6064b9ee39376730e3465fb1a59b42acbe79be572
+    size: 49550912
+    checksum: sha256:7b078e21ca763df4f5fcbcdaf70055996962ffa26c9ba6193fa5c21d6464768d
     name: postgresql
-    evr: 16.15-1.module+el9.9.0+24998+448a67e8
+    evr: 16.16-1.module+el9.9.0+25459+b8d9087a
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/source/SRPMS/Packages/p/python3.12-3.12.16-2.el9_9.src.rpm
     repoid: rhel-9-for-x86_64-appstream-source-rpms
     size: 20918744
@@ -933,12 +933,12 @@ arches:
     checksum: sha256:29f65b1cd60e699a8a696642fcb5af6fb89714dc416b85a9a11d02ea824db0d2
     name: ima-evm-utils
     evr: 1.6.2-4.el9
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/k/kernel-5.14.0-741.24.1.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/k/kernel-5.14.0-741.28.1.el9_9.src.rpm
     repoid: rhel-9-for-x86_64-baseos-source-rpms
-    size: 153638353
-    checksum: sha256:5473c5aaa19dc5c5fe1093778f78a34bdf1d755e800709b94ffbd20f46d36cb1
+    size: 153690036
+    checksum: sha256:202ee7b5ca724c4e908ee1e85cc79b850353ff2843ddd7136fa6d27c45dc2a80
     name: kernel
-    evr: 5.14.0-741.24.1.el9_9
+    evr: 5.14.0-741.28.1.el9_9
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/k/keyutils-1.6.3-1.el9.src.rpm
     repoid: rhel-9-for-x86_64-baseos-source-rpms
     size: 150790
@@ -1047,12 +1047,12 @@ arches:
     checksum: sha256:a5cc45d6c158b255cda528c496dbb8bc7783acb9898b97a39a1811230e102d7c
     name: make
     evr: 1:4.3-8.el9
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/o/openssh-9.9p1-16.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/o/openssh-9.9p1-17.el9_9.src.rpm
     repoid: rhel-9-for-x86_64-baseos-source-rpms
-    size: 2570149
-    checksum: sha256:f509f31c2b192ea06fc9cee250b69a7b77c4276a8b4d3764356aa3433bff67d9
+    size: 2580993
+    checksum: sha256:82046bf63e75d23a553194ab084d65087891e65fbc4a8de6b99afd857972788d
     name: openssh
-    evr: 9.9p1-16.el9_9
+    evr: 9.9p1-17.el9_9
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/o/openssl-3.5.9-1.el9_9.src.rpm
     repoid: rhel-9-for-x86_64-baseos-source-rpms
     size: 54059665
@@ -1132,7 +1132,7 @@ arches:
     name: zstd
     evr: 1.5.5-1.el9
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/a79223eca40f984a594b2dec4697238d8fbf565001550fc1ad7e4bf78f0d656b-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/7691982eae21d61d9bf89ae39cabf97f99ea4666199408607ecab4c31547b6eb-modules.yaml.gz
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 79829
-    checksum: sha256:a79223eca40f984a594b2dec4697238d8fbf565001550fc1ad7e4bf78f0d656b
+    size: 88809
+    checksum: sha256:7691982eae21d61d9bf89ae39cabf97f99ea4666199408607ecab4c31547b6eb
