@@ -67,27 +67,27 @@ arches:
     name: gcc
     evr: 14.4.1-5.el10_3
     sourcerpm: gcc-14.4.1-5.el10_3.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/git-2.52.0-1.el10.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/git-2.52.1-1.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 47138
-    checksum: sha256:622dffee89bf78f57e572f156d216e75785b184dc1db2b5ea943871d790b2abf
+    size: 46405
+    checksum: sha256:ded5dafbbe838cdf23ec4d742b1bf260821c22789842847d102496dfd734654a
     name: git
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/git-core-2.52.0-1.el10.x86_64.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/git-core-2.52.1-1.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 5406101
-    checksum: sha256:bb244ca5fe4ad18b8e628861556b57569d51546d3e4f2a3f478dabc0f158712f
+    size: 5411650
+    checksum: sha256:b03e1dbf34184ec76fccf45e1dda9cacbdf284d6d79a164c7ecf190cb2a9fbd2
     name: git-core
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/git-core-doc-2.52.0-1.el10.noarch.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/git-core-doc-2.52.1-1.el10_3.noarch.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 3377934
-    checksum: sha256:0a69ab9204f3994ae5c16ca3e8fdf15a650918ca16c0e7c660c9afda69123142
+    size: 3379925
+    checksum: sha256:14cbe2d9317d361f09091925bc8d883cfed7cc7c4486b751d99c3e6ce92a06fb
     name: git-core-doc
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/glibc-devel-2.39-147.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
     size: 605458
@@ -95,48 +95,48 @@ arches:
     name: glibc-devel
     evr: 2.39-147.el10_3
     sourcerpm: glibc-2.39-147.el10_3.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/go-toolset-1.27.3-1.el10_3.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/go-toolset-1.27.4-3.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 13201
-    checksum: sha256:10ba6f7f364771c54d184263bb44c4c211d7797c6a4598a0ca7b83fd0038d337
+    size: 13457
+    checksum: sha256:36084b6b3f603204cec5c38be23a9b281542f57d51e9d9b193e8c4bb7d633fb5
     name: go-toolset
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/golang-1.27.3-1.el10_3.x86_64.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/golang-1.27.4-3.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 1511109
-    checksum: sha256:1324a059b32fe6d28aac219a4eceb595416c2b5c1ac62876295d39d794ae61dd
+    size: 1511479
+    checksum: sha256:8609d2f8383cd891e398ef2fb965baba6f1b8593fe15f5e3f8ee1f5458b0be35
     name: golang
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/golang-bin-1.27.3-1.el10_3.x86_64.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/golang-bin-1.27.4-3.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 53126542
-    checksum: sha256:308a0fbba6bce25e1f9a87614a5d455cb5e386d350b1b920d54d1066ef2c735e
+    size: 53180654
+    checksum: sha256:a7737f8c59779ed91ac4c673156eb6070b06862d3c4089e52592834eef60f739
     name: golang-bin
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/golang-race-1.27.3-1.el10_3.x86_64.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/golang-race-1.27.4-3.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 1741860
-    checksum: sha256:db14aa3b0ce0b20691355e89d89a3e8899d946515d697cba6bcb247297e24a5e
+    size: 639121
+    checksum: sha256:7d6719375d087bd2415b51a0203e8bfc332790e0e5ddf4b600239ef4dffe4dc1
     name: golang-race
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/golang-src-1.27.3-1.el10_3.noarch.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/g/golang-src-1.27.4-3.el10_3.noarch.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 13724919
-    checksum: sha256:5fea72016d906a4c9c06ff8266d228269f849156d8c7eb94048063288d2d50c4
+    size: 13738442
+    checksum: sha256:1001a4b5d746256b9e632c4293c85b3b962ede0694961ad2f87b1ec9397264ca
     name: golang-src
-    evr: 1.27.3-1.el10_3
-    sourcerpm: golang-1.27.3-1.el10_3.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-264.17.1.el10_3.x86_64.rpm
+    evr: 1.27.4-3.el10_3
+    sourcerpm: golang-1.27.4-3.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-264.21.1.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 3580065
-    checksum: sha256:a37fecdfffab230f6c7d8759d3eb22ab0cef70631759da6e7ed74b63be5096a3
+    size: 3595061
+    checksum: sha256:b789e7f3e47f5b4b42bbddaea27e76af2e12e21af66b2564cffa587a6c55cc07
     name: kernel-headers
-    evr: 6.12.0-264.17.1.el10_3
-    sourcerpm: kernel-6.12.0-264.17.1.el10_3.src.rpm
+    evr: 6.12.0-264.21.1.el10_3
+    sourcerpm: kernel-6.12.0-264.21.1.el10_3.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/k/keyutils-libs-devel-1.6.3-5.el10.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
     size: 66541
@@ -403,13 +403,13 @@ arches:
     name: perl-Getopt-Std
     evr: 1.14-515.el10_2
     sourcerpm: perl-5.40.2-515.el10_2.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/perl-Git-2.52.0-1.el10.noarch.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/perl-Git-2.52.1-1.el10_3.noarch.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 44019
-    checksum: sha256:3294e57cc05763a07f3ee1d1f1f3707d2b88afee72fb9fb90215bcce9e5d7a36
+    size: 43253
+    checksum: sha256:eac04f0a482a90ac1d5003a691ccc6470c0ef27a2db6be0b2e1dbe5b22576d8c
     name: perl-Git
-    evr: 2.52.0-1.el10
-    sourcerpm: git-2.52.0-1.el10.src.rpm
+    evr: 2.52.1-1.el10_3
+    sourcerpm: git-2.52.1-1.el10_3.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/perl-HTTP-Tiny-0.088-512.el10.noarch.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
     size: 61006
@@ -711,34 +711,34 @@ arches:
     name: popt-devel
     evr: 1.19-8.el10
     sourcerpm: popt-1.19-8.el10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/postgresql18-18.6-1.el10_2.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/postgresql18-18.7-1.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 2163940
-    checksum: sha256:208e59839b193201b7e3d64223dffa8101ddfb0ecf832c213b7ea5e85a705897
+    size: 2163734
+    checksum: sha256:4e13b0a88f7a7922ce782fb44f7c3ab337abcca0676619b3945cc0935baa699c
     name: postgresql18
-    evr: 18.6-1.el10_2
-    sourcerpm: postgresql18-18.6-1.el10_2.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/postgresql18-private-devel-18.6-1.el10_2.x86_64.rpm
+    evr: 18.7-1.el10_3
+    sourcerpm: postgresql18-18.7-1.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/postgresql18-private-devel-18.7-1.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 73418
-    checksum: sha256:778679689eeec8cee1ce22020c900b307ecead4bb14b041d2661859e9194ae96
+    size: 74314
+    checksum: sha256:0172ef934cf8424431e2d7b73b253d0a5f212b01d943e7017e08bca226091686
     name: postgresql18-private-devel
-    evr: 18.6-1.el10_2
-    sourcerpm: postgresql18-18.6-1.el10_2.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/postgresql18-private-libs-18.6-1.el10_2.x86_64.rpm
+    evr: 18.7-1.el10_3
+    sourcerpm: postgresql18-18.7-1.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/postgresql18-private-libs-18.7-1.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 167173
-    checksum: sha256:4c6aaf1b14772133d76f57cb586bc4b2b5b875492f1ede35414cac89e5983e90
+    size: 167882
+    checksum: sha256:ade69553a01a6d486b303caff2606ba5b3fe4177f3f9078f7dec02928cb5b4ac
     name: postgresql18-private-libs
-    evr: 18.6-1.el10_2
-    sourcerpm: postgresql18-18.6-1.el10_2.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/postgresql18-server-devel-18.6-1.el10_2.x86_64.rpm
+    evr: 18.7-1.el10_3
+    sourcerpm: postgresql18-18.7-1.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/postgresql18-server-devel-18.7-1.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 1721348
-    checksum: sha256:df5d312961fcb5eeb6a8f1d99226741b6fe940921f884327458079f427f121e5
+    size: 1728692
+    checksum: sha256:ac8f7e3644b1ad60925881f7334d76313935ac4cd649257e2bc4078b21bfacad
     name: postgresql18-server-devel
-    evr: 18.6-1.el10_2
-    sourcerpm: postgresql18-18.6-1.el10_2.src.rpm
+    evr: 18.7-1.el10_3
+    sourcerpm: postgresql18-18.7-1.el10_3.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/p/python-unversioned-command-3.12.16-2.el10_3.noarch.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
     size: 17392
@@ -1208,20 +1208,20 @@ arches:
     name: openldap
     evr: 2.6.13-1.el10
     sourcerpm: openldap-2.6.13-1.el10.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/os/Packages/o/openssh-9.9p1-33.el10_3.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/os/Packages/o/openssh-9.9p1-34.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-baseos-rpms
-    size: 370105
-    checksum: sha256:535ef56d52e86f629329d4ffcfbd977ec7ed85934e3ae46f2da09b658acf5f2f
+    size: 370254
+    checksum: sha256:561299b103268e19458efa2a16a442535730a14357d8e0f2e876f7074b7d6ca2
     name: openssh
-    evr: 9.9p1-33.el10_3
-    sourcerpm: openssh-9.9p1-33.el10_3.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/os/Packages/o/openssh-clients-9.9p1-33.el10_3.x86_64.rpm
+    evr: 9.9p1-34.el10_3
+    sourcerpm: openssh-9.9p1-34.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/os/Packages/o/openssh-clients-9.9p1-34.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-baseos-rpms
-    size: 794708
-    checksum: sha256:ecd0bc786a56cc9a669c1e719d562dfe978f93e8d518f0ad418ab1a7274e7db1
+    size: 795565
+    checksum: sha256:3e19ff76b843ce464efc7eb68b9e170787bbb20051399a2d487d2368978f0868
     name: openssh-clients
-    evr: 9.9p1-33.el10_3
-    sourcerpm: openssh-9.9p1-33.el10_3.src.rpm
+    evr: 9.9p1-34.el10_3
+    sourcerpm: openssh-9.9p1-34.el10_3.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/os/Packages/p/pam-1.6.1-11.el10.x86_64.rpm
     repoid: rhel-10-for-x86_64-baseos-rpms
     size: 606386
@@ -1408,18 +1408,18 @@ arches:
     checksum: sha256:d46c690ce57cfe8e7a3b55f2e5ffdbebde26e673a69d690d35ba031d13f58e46
     name: delve
     evr: 1.27.2-3.el10_3
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/g/git-2.52.0-1.el10.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/g/git-2.52.1-1.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-appstream-source-rpms
-    size: 8050887
-    checksum: sha256:57b2e6edcc8de562d6ce4b67068aadc9c2fe2f913f0076bbb9f4de04cb062faf
+    size: 8056569
+    checksum: sha256:021dd7614b7cb5e7b58c2c8b7f226d41142d87ef7ff3bc7063a0e1716fb2e370
     name: git
-    evr: 2.52.0-1.el10
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/g/golang-1.27.3-1.el10_3.src.rpm
+    evr: 2.52.1-1.el10_3
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/g/golang-1.27.4-3.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-appstream-source-rpms
-    size: 37187689
-    checksum: sha256:0a2e4988bd41e3cb334c601ef9ce4a4ab8172b6fd7fa2dddb908953bd347c0f7
+    size: 37206225
+    checksum: sha256:1e15080e51df0296cbbf60b6dd40cf6e6ca743ad2ba3bff9d93ffab157fc177e
     name: golang
-    evr: 1.27.3-1.el10_3
+    evr: 1.27.4-3.el10_3
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/l/libmpc-1.3.1-7.el10.src.rpm
     repoid: rhel-10-for-x86_64-appstream-source-rpms
     size: 796515
@@ -1666,12 +1666,12 @@ arches:
     checksum: sha256:0096ba21ab6be6cd5b0553768abd4c2e5386b8b1775dff7d3e97393689e410b4
     name: perl-podlators
     evr: 1:5.01-511.el10
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/p/postgresql18-18.6-1.el10_2.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/p/postgresql18-18.7-1.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-appstream-source-rpms
-    size: 47842883
-    checksum: sha256:ad8e77c51214d44a9dc2647db59633886329d4ab075ff3278918f3af6555a7c1
+    size: 48845395
+    checksum: sha256:a4f97e3833fe29cefcf84342003c4a9b2fb95fb704359313e95fe6126423ed94
     name: postgresql18
-    evr: 18.6-1.el10_2
+    evr: 18.7-1.el10_3
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/source/SRPMS/Packages/p/python3.14-3.14.10-1.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-appstream-source-rpms
     size: 24387134
@@ -1840,12 +1840,12 @@ arches:
     checksum: sha256:5715b494471c7d28ee7dbac67ea1b1fdb6ab711e032dab9b2a062ee9c330de20
     name: jansson
     evr: 2.14-3.el10
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/k/kernel-6.12.0-264.17.1.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/k/kernel-6.12.0-264.21.1.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
-    size: 161614244
-    checksum: sha256:1b3898eda82ada2a97acf4cb4e8247ee0c40569f042e6724f64d16673ddb3eb7
+    size: 161678479
+    checksum: sha256:d15c79757552418853b9d6227d7519c3e704e4460adc0f7bd3ba0f5ad54a4ff3
     name: kernel
-    evr: 6.12.0-264.17.1.el10_3
+    evr: 6.12.0-264.21.1.el10_3
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/k/keyutils-1.6.3-5.el10.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
     size: 165798
@@ -2008,12 +2008,12 @@ arches:
     checksum: sha256:8d946e19e3b2887a1d41e7745fd21cbc82c3a939cdf3ee0fc3c00cfc69785f9d
     name: openldap
     evr: 2.6.13-1.el10
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/o/openssh-9.9p1-33.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/o/openssh-9.9p1-34.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
-    size: 2432902
-    checksum: sha256:c60f06d4e4ffb45c5a9c9a7c1b5bf3b0b96b76181bf5f2923b16d9e8250d3971
+    size: 2450631
+    checksum: sha256:d818ec755433f9e2888ee9ac1ba154d792236216facd748677bf3c526c654e08
     name: openssh
-    evr: 9.9p1-33.el10_3
+    evr: 9.9p1-34.el10_3
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/o/openssl-3.5.9-1.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
     size: 54111102
