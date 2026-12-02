@@ -130,13 +130,13 @@ arches:
     name: golang-src
     evr: 1.27.4-3.el10_3
     sourcerpm: golang-1.27.4-3.el10_3.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-264.21.1.el10_3.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/k/kernel-headers-6.12.0-264.22.1.el10_3.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
-    size: 3595061
-    checksum: sha256:b789e7f3e47f5b4b42bbddaea27e76af2e12e21af66b2564cffa587a6c55cc07
+    size: 3604509
+    checksum: sha256:395e8878f60267e90eb4dde543202fe9d95a5dc7909e49907766e2d88824dff2
     name: kernel-headers
-    evr: 6.12.0-264.21.1.el10_3
-    sourcerpm: kernel-6.12.0-264.21.1.el10_3.src.rpm
+    evr: 6.12.0-264.22.1.el10_3
+    sourcerpm: kernel-6.12.0-264.22.1.el10_3.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/appstream/os/Packages/k/keyutils-libs-devel-1.6.3-5.el10.x86_64.rpm
     repoid: rhel-10-for-x86_64-appstream-rpms
     size: 66541
@@ -1840,12 +1840,12 @@ arches:
     checksum: sha256:5715b494471c7d28ee7dbac67ea1b1fdb6ab711e032dab9b2a062ee9c330de20
     name: jansson
     evr: 2.14-3.el10
-  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/k/kernel-6.12.0-264.21.1.el10_3.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/k/kernel-6.12.0-264.22.1.el10_3.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
-    size: 161678479
-    checksum: sha256:d15c79757552418853b9d6227d7519c3e704e4460adc0f7bd3ba0f5ad54a4ff3
+    size: 161702572
+    checksum: sha256:bbf13f5959cf4012e79be3b9a2075e280ef27947e00edd7a86fd64e905b0daf1
     name: kernel
-    evr: 6.12.0-264.21.1.el10_3
+    evr: 6.12.0-264.22.1.el10_3
   - url: https://cdn.redhat.com/content/dist/rhel10/10/x86_64/baseos/source/SRPMS/Packages/k/keyutils-1.6.3-5.el10.src.rpm
     repoid: rhel-10-for-x86_64-baseos-source-rpms
     size: 165798
