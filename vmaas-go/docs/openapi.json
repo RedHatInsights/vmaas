@@ -1227,6 +1227,92 @@
         ],
         "type": "object"
       },
+      "vmaas.UnpatchedPackageCPEs": {
+        "additionalProperties": {
+          "additionalProperties": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "type": "object"
+        },
+        "type": "object"
+      },
+      "vmaas.UnpatchedPackageList": {
+        "additionalProperties": {
+          "$ref": "#/components/schemas/vmaas.UnpatchedPackageCPEs"
+        },
+        "type": "object"
+      },
+      "vmaas.UnpatchedPackages": {
+        "properties": {
+          "exported": {
+            "example": "2024-11-20T12:37:47.605526Z",
+            "type": "string"
+          },
+          "last_change": {
+            "example": "2024-11-20T12:36:49.640592Z",
+            "type": "string"
+          },
+          "page": {
+            "type": "integer"
+          },
+          "page_size": {
+            "type": "integer"
+          },
+          "pages": {
+            "type": "integer"
+          },
+          "unpatched_packages": {
+            "$ref": "#/components/schemas/vmaas.UnpatchedPackageList"
+          }
+        },
+        "type": "object"
+      },
+      "vmaas.UnpatchedPackagesRequest": {
+        "properties": {
+          "cpe_list": {
+            "example": [
+              "cpe:/o:redhat:enterprise_linux:9.*"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "uniqueItems": false
+          },
+          "modules_list": {
+            "items": {
+              "$ref": "#/components/schemas/vmaas.ModuleStreamPtrs"
+            },
+            "type": "array",
+            "uniqueItems": false
+          },
+          "package_name_list": {
+            "example": [
+              ".*"
+            ],
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "uniqueItems": false
+          },
+          "page": {
+            "example": 1,
+            "type": "integer"
+          },
+          "page_size": {
+            "example": 10,
+            "type": "integer"
+          }
+        },
+        "required": [
+          "package_name_list"
+        ],
+        "type": "object"
+      },
       "vmaas.Update": {
         "properties": {
           "basearch": {
@@ -2526,6 +2612,67 @@
           }
         },
         "summary": "Get details for a repository"
+      }
+    },
+    "/unpatched_packages": {
+      "post": {
+        "description": "Returns paginated unfixed package/CVE associations. Package names, CPEs, and module fields accept full-match regular expressions.",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/vmaas.UnpatchedPackagesRequest",
+                "summary": "request",
+                "description": "unpatched package filters"
+              }
+            }
+          },
+          "description": "unpatched package filters",
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/vmaas.UnpatchedPackages"
+                }
+              }
+            },
+            "description": "OK"
+          },
+          "400": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/utils.ErrorResponse"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "500": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/utils.ErrorResponse"
+                }
+              }
+            },
+            "description": "Bad Request"
+          },
+          "503": {
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/utils.ErrorResponse"
+                }
+              }
+            },
+            "description": "Bad Request"
+          }
+        },
+        "summary": "Get unfixed CVEs by package, CPE, and module stream"
       }
     },
     "/updates": {
