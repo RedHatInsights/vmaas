@@ -24,7 +24,7 @@ from vmaas.reposcan.database.database_handler import DatabaseHandler, NamedCurso
 DEFAULT_KEEP_COPIES = "3"
 DUMP = '/data/vmaas.db'
 DUMP_COMPRESSED = f"{DUMP}.zstd"
-DUMP_SCHEMA_VERSION = 6
+DUMP_SCHEMA_VERSION = 7
 LOGGER = get_logger(__name__)
 CFG = Config()
 
@@ -102,6 +102,7 @@ class SqliteDump:
                 self._dump_arch(dump)
                 self._dump_arch_compat(dump)
                 self._dump_package_details(dump)
+                self._dump_src_pkg_name_cpe_rpm_name(dump)
                 self._dump_repo(dump)
                 self._dump_errata(dump)
                 self._dump_cves(dump)
@@ -329,6 +330,38 @@ class SqliteDump:
                                  (pkg_id, name_id, evr_id, arch_id, sum_id, desc_id, source_package_id, modified))
 
                     self.package_ids.append(pkg_id)
+
+    def _dump_src_pkg_name_cpe_rpm_name(self, dump):
+        """Export CPE-scoped source package names and the RPM names built from them."""
+        dump.execute("""
+            create table if not exists src_pkg_name_cpe_rpm_name (
+                src_pkg_name_id integer not null,
+                cpe_id integer not null,
+                rpm_name_id integer not null,
+                primary key (src_pkg_name_id, cpe_id, rpm_name_id)
+            )""")
+        with self._named_cursor() as cursor:
+            cursor.execute("""
+                select distinct src.name_id, cr.cpe_id, rpm.name_id
+                from package src
+                join package rpm on rpm.source_package_id = src.id
+                join pkg_repo pr on pr.pkg_id = rpm.id
+                join cpe_repo cr on cr.repo_id = pr.repo_id
+                where src.source_package_id is null
+                union
+                select distinct src.name_id, ccs.cpe_id, rpm.name_id
+                from package src
+                join package rpm on rpm.source_package_id = src.id
+                join pkg_repo pr on pr.pkg_id = rpm.id
+                join repo r on r.id = pr.repo_id
+                join cpe_content_set ccs on ccs.content_set_id = r.content_set_id
+                where src.source_package_id is null
+                  and not exists (select 1 from cpe_repo cr where cr.repo_id = r.id)
+            """)
+            for src_name_id, cpe_id, rpm_name_id in cursor:
+                dump.execute(
+                    "insert into src_pkg_name_cpe_rpm_name values (?, ?, ?)", (src_name_id, cpe_id, rpm_name_id)
+                )
 
     def _dump_repo(self, dump):
         """Select repo mappings"""

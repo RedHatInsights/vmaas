@@ -12,6 +12,7 @@ func InitAPI(api *gin.RouterGroup) {
 	api.POST("/updates", controllers.UpdatesPostHandler)
 	api.GET("/vulnerabilities/:package", controllers.VulnerabilitiesHandler)
 	api.POST("/vulnerabilities", controllers.VulnerabilitiesPostHandler)
+	api.POST("/unpatched_packages", controllers.UnpatchedPackagesPostHandler)
 
 	api.GET("/cves/:cve", controllers.CvesHandler)
 	api.POST("/cves", controllers.CvesPostHandler)
