@@ -1119,9 +1119,16 @@ class SyncTask:
 
     @classmethod
     def cancel(cls):
-        """Terminate the process pool."""
-        cls._process.terminate()
-        cls._process.join()
+        """Discard running and queued tasks, then recreate the worker pool."""
+        # Do not terminate the worker process directly: a worker blocked waiting
+        # for a task holds the pool's inqueue lock, and a process killed while
+        # holding it never releases the lock, deadlocking the pool. Terminating
+        # the whole pool lets workers shut down gracefully via sentinel and also
+        # discards any task that was queued but not yet picked up, which would
+        # otherwise run on a worker the pool respawns.
+        cls.workers.terminate()
+        cls.workers.join()
+        cls.workers = Pool(1)
         cls.finish()
 
 
