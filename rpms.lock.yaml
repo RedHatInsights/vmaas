@@ -39,20 +39,20 @@ arches:
     name: git-core
     evr: 2.52.1-1.el9_9
     sourcerpm: git-2.52.1-1.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/glibc-devel-2.34-290.el9_9.2.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 47017
-    checksum: sha256:0a709e953cf9f7558e879e0b0094311c221b7a5f65c91474ed80dc5879442457
+    size: 46266
+    checksum: sha256:96240bba149cd8be734f7378393b448cf08bc460b2f3a78818f6b2644103f73e
     name: glibc-devel
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.x86_64.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/glibc-headers-2.34-290.el9_9.2.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 567423
-    checksum: sha256:40589cc57b4a60d2eb35215b90b0e9466cbaf0b9d00f8474c7d6c0e267a84d77
+    size: 566703
+    checksum: sha256:1c3412d29073e83aae029c23bee09a27c24bc5166b2d6f68019ccc3a5e0471b8
     name: glibc-headers
-    evr: 2.34-290.el9_9
-    sourcerpm: glibc-2.34-290.el9_9.src.rpm
+    evr: 2.34-290.el9_9.2
+    sourcerpm: glibc-2.34-290.el9_9.2.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/g/go-toolset-1.27.4-1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
     size: 13017
@@ -585,13 +585,6 @@ arches:
     name: openssl
     evr: 1:3.5.10-1.el9_9
     sourcerpm: openssl-3.5.10-1.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/o/openssl-libs-3.5.10-1.el9_9.x86_64.rpm
-    repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 2442014
-    checksum: sha256:060d468c4132dd45abb1f56b61fce22269d094846938e85e6cc8f87f6f857596
-    name: openssl-libs
-    evr: 1:3.5.10-1.el9_9
-    sourcerpm: openssl-3.5.10-1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/p/pam-1.5.1-29.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 645188
@@ -690,25 +683,11 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/r/rpm-4.16.1.3-45.el9_9.x86_64.rpm
-    repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 554916
-    checksum: sha256:2155473ce775005075236d779db2afcfbc527023e6f3d6ecd520ee282829720f
-    name: rpm
-    evr: 4.16.1.3-45.el9_9
-    sourcerpm: rpm-4.16.1.3-45.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/r/rpm-build-libs-4.16.1.3-45.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 95794
     checksum: sha256:5da7b3b281f6da8af52cf3081c6f864c4ed4c03fc295fe989275a1413e0df7f8
     name: rpm-build-libs
-    evr: 4.16.1.3-45.el9_9
-    sourcerpm: rpm-4.16.1.3-45.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/r/rpm-libs-4.16.1.3-45.el9_9.x86_64.rpm
-    repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 320361
-    checksum: sha256:097a5160a3ac9128ed648c6486d34079fcefb8646a264d6fb941648764915703
-    name: rpm-libs
     evr: 4.16.1.3-45.el9_9
     sourcerpm: rpm-4.16.1.3-45.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/r/rpm-sign-libs-4.16.1.3-45.el9_9.x86_64.rpm
@@ -924,12 +903,12 @@ arches:
     checksum: sha256:2b68dc5e93cbbf5151bfb7ecc436571c6f3cff0fee5d671bb41251e281e108c5
     name: gcc
     evr: 11.5.0-17.el9_9
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.34-290.el9_9.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/g/glibc-2.34-290.el9_9.2.src.rpm
     repoid: rhel-9-for-x86_64-baseos-source-rpms
-    size: 20524270
-    checksum: sha256:341a60277f0acd08c83da9051a513124280d617425e7e68747d27cb85ac285aa
+    size: 20530003
+    checksum: sha256:9416be5e03a730befdca057f06db0eb1c056ec23fa9d46e88e7b9a59af440353
     name: glibc
-    evr: 2.34-290.el9_9
+    evr: 2.34-290.el9_9.2
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/source/SRPMS/Packages/g/gpgme-1.15.1-6.el9.src.rpm
     repoid: rhel-9-for-x86_64-baseos-source-rpms
     size: 1737968
@@ -1153,7 +1132,7 @@ arches:
     name: zstd
     evr: 1.5.5-1.el9_9.1
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/abc5665a0be61dc12f49b30c38a1dc1faf5422f7d7633d0f16659742186e3b3f-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/19bf194e86e67fc1e8e96ea86bef035cf9053e4a8ccf99951d041f2c8cd9a522-modules.yaml.gz
     repoid: rhel-9-for-x86_64-appstream-rpms
     size: 90457
-    checksum: sha256:abc5665a0be61dc12f49b30c38a1dc1faf5422f7d7633d0f16659742186e3b3f
+    checksum: sha256:19bf194e86e67fc1e8e96ea86bef035cf9053e4a8ccf99951d041f2c8cd9a522
