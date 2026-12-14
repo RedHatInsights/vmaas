@@ -28,6 +28,7 @@ class TestExporter:
             self.check_updates(dbdump)
             self.check_evr(dbdump)
             self.check_package_details(dbdump)
+            self.check_src_pkg_name_cpe_rpm_name(dbdump)
             self.check_repo(dbdump)
             self.check_errata(dbdump)
             self.check_modules(dbdump)
@@ -136,6 +137,11 @@ class TestExporter:
         assert strings[item[4]] == "description1"
         assert not item[5]
         assert item[6][0:10] == time.strftime('%Y-%m-%d')
+
+    def check_src_pkg_name_cpe_rpm_name(self, dbdump):
+        """Check CPE-scoped source package name to RPM package name mappings."""
+        actual = set(dbdump.execute('select src_pkg_name_id, cpe_id, rpm_name_id from src_pkg_name_cpe_rpm_name'))
+        assert actual == {(101, 901, 101), (101, 901, 102), (101, 901, 103), (101, 902, 103), (101, 902, 104)}
 
     def check_repo(self, dbdump):
         """Check repo data in dump."""

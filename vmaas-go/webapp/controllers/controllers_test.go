@@ -141,6 +141,27 @@ func TestPkgListPostHandlerInvalidJSON(t *testing.T) {
 	assert.Equal(t, 400, w.Code)
 }
 
+func TestUnpatchedPackagesPostHandlerInvalidJSON(t *testing.T) {
+	router := setupTestController()
+
+	router.POST("/unpatched_packages", UnpatchedPackagesPostHandler)
+	req := createTestRequestWithBody("POST", "/unpatched_packages", "invalid")
+	w := performRequest(router, req)
+
+	assert.Equal(t, http.StatusBadRequest, w.Code)
+}
+
+func TestUnpatchedPackagesPostHandlerWithoutCache(t *testing.T) {
+	router := setupTestController()
+	core.VmaasAPI = nil
+
+	router.POST("/unpatched_packages", UnpatchedPackagesPostHandler)
+	req := createTestRequestWithBody("POST", "/unpatched_packages", `{"package_name_list":[".*"]}`)
+	w := performRequest(router, req)
+
+	assert.Equal(t, http.StatusServiceUnavailable, w.Code)
+}
+
 func TestPkgTreeHandlerWithoutCache(t *testing.T) {
 	router := setupTestController()
 	core.VmaasAPI = nil
@@ -250,6 +271,7 @@ func createTestRequest(url string) *http.Request {
 	return httptest.NewRequest("GET", url, nil)
 }
 
+//nolint:unparam // This helper retains the method argument for consistency with related request helpers.
 func createTestRequestWithBody(method, url, body string) *http.Request {
 	req := httptest.NewRequest(method, url, bytes.NewBufferString(body))
 	req.Header.Set("Content-Type", "application/json")
@@ -367,6 +389,16 @@ func TestPkgTreeHandlerCacheLoaded(t *testing.T) {
 	w := performRequest(router, req)
 
 	assert.Equal(t, 200, w.Code)
+}
+
+func TestUnpatchedPackagesPostHandlerCacheLoaded(t *testing.T) {
+	router := setupTestController()
+
+	router.POST("/unpatched_packages", UnpatchedPackagesPostHandler)
+	req := createTestRequestWithBody("POST", "/unpatched_packages", `{"package_name_list":[".*"]}`)
+	w := performRequest(router, req)
+
+	assert.Equal(t, http.StatusOK, w.Code)
 }
 
 func TestPatchesHandlerCacheLoaded(t *testing.T) {

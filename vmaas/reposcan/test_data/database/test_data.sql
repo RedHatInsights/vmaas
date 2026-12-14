@@ -1,5 +1,8 @@
 DELETE FROM csaf_cve_product;
 DELETE FROM csaf_product;
+DELETE FROM cpe_repo;
+DELETE FROM cpe_content_set;
+DELETE FROM cpe;
 DELETE FROM errata_cve;
 DELETE FROM cve;
 DELETE FROM pkg_errata;
@@ -58,6 +61,10 @@ INSERT INTO content_set (id, label, name, product_id) VALUES
   (601, 'content set 1', 'content-set-name-1', 501),
   (602, 'content set 2', 'content-set-name-2', 502);
 
+INSERT INTO cpe (id, label) VALUES
+  (901, 'cpe:/o:redhat:enterprise_linux:1'),
+  (902, 'cpe:/o:redhat:enterprise_linux:2');
+
 INSERT INTO certificate (id, name, ca_cert, cert, key) VALUES
   (701, 'certificate-name-1', 'ca_cert_1', 'cert1', 'key1'),
   (702, 'certificate-name-2', 'ca_cert_2', 'cert2', 'key2');
@@ -75,6 +82,12 @@ INSERT INTO pkg_repo (pkg_id, repo_id) VALUES
   (306, 801),
   (306, 802),
   (307, 802);
+
+INSERT INTO cpe_repo (cpe_id, repo_id) VALUES
+  (901, 801);
+
+INSERT INTO cpe_content_set (cpe_id, content_set_id) VALUES
+  (902, 602);
 
 INSERT INTO errata_repo (errata_id, repo_id) VALUES
   (401, 801),
