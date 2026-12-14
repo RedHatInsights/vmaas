@@ -11,7 +11,7 @@ Audited for PQC readiness. VMaaS code does not choose a hash algorithm for any s
 | `vmaas/reposcn/repodata.checksum.py`            | MD5 / SHA-1 / SHA256      | Verify downloaded repo metadata                        | Auth is provided by TLS and entitlement-cert auth to the CDN. **Note:** This **must** be revisted if repomd.xml signature verification is ever added. |  
 | `vmaas/reposcan/redhatreleasegraph/modeling.py` | SHA-256                   | `release_graph.checksum` change detection              | Only used to skip DB updates for unchanged graphs and not exposed via the API                                                                         |
 | `vmaas/reposcan/exporter.py`                    | SipHash (Python built-in) | Duplication IDs for summary strings in the SQLite dump | Internal row identifiers for deduplication                                                                                                            |
-| `vmaas-go/go/mod`                               | xxHash                    | Prometheus client internals                            | Hashing for metrics                                                                                                                                   |
+| `vmaas-go/go.mod`                               | xxHash                    | Prometheus client internals                            | Hashing for metrics                                                                                                                                   |
 
 
 ### Exceptions
