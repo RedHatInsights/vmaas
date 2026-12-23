@@ -88,13 +88,13 @@ arches:
     name: golang-src
     evr: 1.27.5-1.el9_9
     sourcerpm: golang-1.27.5-1.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.37.1.el9_9.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/k/kernel-headers-5.14.0-741.38.1.el9_9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 2863789
-    checksum: sha256:eec874a5fb77d3359dc21c02a5f1934b06bc1e93229370d29ce7f53f4070b6c4
+    size: 2870113
+    checksum: sha256:c3f75624ea4d69e64f48c68d12e87b415d53e504e0b20d2c4e184bc761a5c79e
     name: kernel-headers
-    evr: 5.14.0-741.37.1.el9_9
-    sourcerpm: kernel-5.14.0-741.37.1.el9_9.src.rpm
+    evr: 5.14.0-741.38.1.el9_9
+    sourcerpm: kernel-5.14.0-741.38.1.el9_9.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/Packages/l/libffi-devel-3.4.2-8.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-appstream-rpms
     size: 32520
@@ -697,27 +697,34 @@ arches:
     name: rpm-sign-libs
     evr: 4.16.1.3-45.el9_9
     sourcerpm: rpm-4.16.1.3-45.el9_9.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/systemd-252-79.el9_9.1.x86_64.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/systemd-252-79.el9_9.4.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 4396903
-    checksum: sha256:38f36d12bf8ff4a0b75d503913742efc4630dff2ef96dc09e29dd89d4fd557b3
+    size: 4399890
+    checksum: sha256:3d8518a380b1819c138afa1e2df2b133ac03945871646fcbfdb2f2dbd6b9e306
     name: systemd
-    evr: 252-79.el9_9.1
-    sourcerpm: systemd-252-79.el9_9.1.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/systemd-pam-252-79.el9_9.1.x86_64.rpm
+    evr: 252-79.el9_9.4
+    sourcerpm: systemd-252-79.el9_9.4.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/systemd-libs-252-79.el9_9.4.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 259347
-    checksum: sha256:3a7ae96e4a9445b824a104f0ba7c8f74e681774b110f698964c8351c24d27977
+    size: 664127
+    checksum: sha256:67fa6e044faa715b8f05215bd9a47b267d5df593102c1f666790db4bceb1417d
+    name: systemd-libs
+    evr: 252-79.el9_9.4
+    sourcerpm: systemd-252-79.el9_9.4.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/systemd-pam-252-79.el9_9.4.x86_64.rpm
+    repoid: rhel-9-for-x86_64-baseos-rpms
+    size: 259881
+    checksum: sha256:a98b1b58f0e3050266223f89298ac80115775ac801890ef196fa63c7ca788ae4
     name: systemd-pam
-    evr: 252-79.el9_9.1
-    sourcerpm: systemd-252-79.el9_9.1.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/systemd-rpm-macros-252-79.el9_9.1.noarch.rpm
+    evr: 252-79.el9_9.4
+    sourcerpm: systemd-252-79.el9_9.4.src.rpm
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/systemd-rpm-macros-252-79.el9_9.4.noarch.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 41813
-    checksum: sha256:07f7baa81b0ba437650f222813b0e8f316914d1b06440fa83b819a8c7e4bef6d
+    size: 42620
+    checksum: sha256:482d0c0694644aff72d0066fd8b195128306189cc1873cedef855b74d2c21d44
     name: systemd-rpm-macros
-    evr: 252-79.el9_9.1
-    sourcerpm: systemd-252-79.el9_9.1.src.rpm
+    evr: 252-79.el9_9.4
+    sourcerpm: systemd-252-79.el9_9.4.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/t/tpm2-tss-3.2.3-1.el9.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 621714
@@ -838,7 +845,7 @@ arches:
     name: rust
     evr: 1.97.1-4.el9_9
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/203ac388b03e888b80ff368493846fab5e4fee649869e76ed221209dea989aa5-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/aa6f0a1d580c0c448a16f410c907d2496dc0d0928fe3afbdc240d4b5ffac4eb3-modules.yaml.gz
     repoid: rhel-9-for-x86_64-appstream-rpms
-    size: 90457
-    checksum: sha256:203ac388b03e888b80ff368493846fab5e4fee649869e76ed221209dea989aa5
+    size: 92351
+    checksum: sha256:aa6f0a1d580c0c448a16f410c907d2496dc0d0928fe3afbdc240d4b5ffac4eb3
