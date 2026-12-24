@@ -704,13 +704,6 @@ arches:
     name: systemd
     evr: 252-79.el9_9.4
     sourcerpm: systemd-252-79.el9_9.4.src.rpm
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/systemd-libs-252-79.el9_9.4.x86_64.rpm
-    repoid: rhel-9-for-x86_64-baseos-rpms
-    size: 664127
-    checksum: sha256:67fa6e044faa715b8f05215bd9a47b267d5df593102c1f666790db4bceb1417d
-    name: systemd-libs
-    evr: 252-79.el9_9.4
-    sourcerpm: systemd-252-79.el9_9.4.src.rpm
   - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/baseos/os/Packages/s/systemd-pam-252-79.el9_9.4.x86_64.rpm
     repoid: rhel-9-for-x86_64-baseos-rpms
     size: 259881
@@ -1139,7 +1132,7 @@ arches:
     name: zstd
     evr: 1.5.5-1.el9_9.1
   module_metadata:
-  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/aa6f0a1d580c0c448a16f410c907d2496dc0d0928fe3afbdc240d4b5ffac4eb3-modules.yaml.gz
+  - url: https://cdn.redhat.com/content/dist/rhel9/9/x86_64/appstream/os/repodata/043c8c051caad1c458eaafe9d6ae1e340c88ac235b6cffcf4df6055f632c09a1-modules.yaml.gz
     repoid: rhel-9-for-x86_64-appstream-rpms
     size: 92351
-    checksum: sha256:aa6f0a1d580c0c448a16f410c907d2496dc0d0928fe3afbdc240d4b5ffac4eb3
+    checksum: sha256:043c8c051caad1c458eaafe9d6ae1e340c88ac235b6cffcf4df6055f632c09a1
